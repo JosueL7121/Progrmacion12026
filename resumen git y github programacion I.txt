@@ -1,0 +1,26 @@
+-Resumen del videoo visto
+
+Este video es del canal de youtube de Fazt es uno de que se han convertido en referencia para personas como yo que empezamos con Git y GitHub. Aunque es un video del 2018 , su enfoque práctico lo mantiene muy vigente porque el autor no se pierde en teoría unicamente, sino que enseña primero como instalar, abre la terminal desde el principio y nos esnseña construyendo un proyecto simple mientras explica como se hace cada cosa. Vemos primero commits, branches, merges, conflictos resueltos en vivo, push/pull, pull requests y todo demostrado con errores intencionales para que se entienda como salir del problema. Algo que me llamo la atencion y que realmente destaca es cómo equilibra lo esencial sin abrumar o aburrir con tantas explicaciones, cubre desde la instalación y configuración básica hasta flujos reales de colaboración en GitHub (forks, PRs, resolución de conflictos), pasando por herramientas útiles como .gitignore, stash, tags y formas de deshacer cambios sin pánico (reset, reflog). El ritmo es calmado pero directo, repite conceptos clave cuando hace falta y siempre justifica por qué usar un comando en vez de otro, algo que ayuda mucho a que pegue la lógica detrás. Hasta ahora en 2026 sigue siendo una excelente base porque los comandos centrales de Git no han cambiado: add, commit, branch, merge, push, etc., funcionan igual lo que hace que sea mas facil aprender, sin duda fue un gran video y aprendi mucho de el y estoy seguro de que toda la informacion me servira para el curso de programacion.
+
+-preguntas
+
+1. ¿Qué es GIT?
+Git es un sistema de control de versiones distribuido que sirve para registrar los cambios  en los archivos a lo largo del tiempo para que se pueda  volver atrás con las que se mencionan, las snapshots (creo que asi se escribe)
+
+2. ¿Cuáles son los comandos más importantes y para que sirven?
+git init pare crear un repositorio nuevo, siguen git status, git add, git commit, git log, git Branch, etc. 
+algunos como el status es para ver el estado actual, los otros son de agregar cambios, guardar, mostrar historial y la de Branch para listar las ramas.
+
+3. ¿Cuál es la diferencia entre Git y Github?
+GitHub es una plataforma en linea con la que me he familiarizado desde el curso de Introducción a los sistemas de computo, sirve para crear repositorios en linea y trabajar nuestros proyectos y git es lo que usamos en la maquina para versionar 
+
+4. Enumere los comandos para subir cambios a un repositorio.
+1. git add = Preparas los cambios.
+2. git commit -m = Guardarr localmente
+3  git pull origin main 
+4. git push origin main  
+
+5. ¿Qué es una branch  ?
+Una branch es una rama, es decir una linea paralela de desarrollo dentro del mismo repositorio. Fazt lo explica como "copias del proyecto donde puedes experimentar sin romper la versión principal" copias donde se pueden cometer errores sin dañar lo principal mas que todo.
+
+- Josué López carne: 0907-25-7245
